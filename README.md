@@ -193,57 +193,10 @@ Run unit tests:
 ```bash
 python -m pytest tests/
 ```
-
-## 📊 Sample Data
-
-Sample resumes and job descriptions are available in the `data/` folder for testing.
-
-## 🚀 Deployment
-
-### Deploy to Heroku
-```bash
-heroku create your-app-name
-git push heroku main
-```
-
-### Deploy to AWS/Azure
-- Use Elastic Beanstalk (AWS) or App Service (Azure)
-- Configure environment variables
-- Set up file storage (S3/Blob Storage)
-
-## 🤝 Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit changes (`git commit -m 'Add AmazingFeature'`)
-4. Push to branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
-- Portfolio: [yourwebsite.com](https://yourwebsite.com)
-
-## 🙏 Acknowledgments
-
-- Flask documentation
-- spaCy NLP library
-- Chart.js for visualizations
-- Font Awesome for icons
-
-## 📧 Contact
-
-For questions or feedback, please reach out:
-- Email: your.email@example.com
-- Issues: [GitHub Issues](https://github.com/yourusername/resume-analyzer/issues)
+**Aniya Tyagi**
+- GitHub: [AniyaTyagi]
 
 ## 🎓 Use Cases
 
@@ -266,7 +219,3 @@ Perfect for:
 - [ ] Batch processing
 - [ ] API endpoints
 - [ ] Mobile app
-
----
-
-**Made with ❤️ for job seekers worldwide**
